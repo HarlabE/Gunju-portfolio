@@ -1,0 +1,454 @@
+import React from "react";
+import { Link } from "react-router-dom";
+import { Project } from "../Components/ProjectGrid";
+
+const HomePage = () => {
+  const project1 = ["React", "Nodejs", "Expressjs", "MongoDB"];
+  const mobile = ["Flutter", "Dart", "Riverpod"];
+  const both = [...project1, ...mobile, "Version control"];
+  return (
+    <>
+      {/* Intro section */}
+      <section className="py-12 flex flex-col lg:flex-row items-center gap-8 mx-2 md:mx-4">
+        <div className="w-full lg:w-1/2 order-2 lg:order-1">
+          <h2 className="text-4xl md:text-5xl font-bold mb-4 leading-tight">
+            Building{" "}
+            <span className="text-primary-100">digital experiences</span> that
+            matter
+          </h2>
+          <p className="text-gray-400 mb-6 text-lg">
+            I create elegant, high-performance web applications with a focus on
+            user experience and clean code. Passionate about solving complex
+            problems with simple solutions.
+          </p>
+          <div className="flex flex-wrap gap-4">
+            <Link
+              to="/projects"
+              className="px-6 py-3 bg-secondary-200 hover:bg-primary-700 text-gray-600  rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
+            >
+              View My Work
+            </Link>
+            <Link
+              to="#contact"
+              className="px-6 py-3 border border-primary-100 text-primary-100  rounded-full hover:bg-primary-50 hover:text-gray-600 transition-all duration-300 transform hover:-translate-y-1"
+            >
+              Contact Me
+            </Link>
+          </div>
+          {/* Next: "Add animated scroll down indicator" */}
+        </div>
+        <div className="w-full lg:w-1/2 order-1 lg:order-2 relative px-4 md:px-0 mb-8 lg:mb-0">
+          <div className="relative w-full h-[400px] rounded-2xl overflow-hidden shadow-2xl transform sm:hover:scale-[1.02] motion-safe:active:scale-[1.02] sm:motion-safe:focus:scale-[1.02] transition-transform duration-500">
+            <div className="absolute inset-0 bg-gradient-to-br from-primary-500/20 to-purple-600/20 z-10"></div>
+            <img
+              src="https://images.unsplash.com/photo-1510915228340-29c85a43dcfe?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              loading="lazy"
+              alt="Developer working on code"
+              className="w-full h-full object-cover"
+              keywords="developer, coding, programming, workspace, computer"
+            />
+            <div className="absolute bottom-4 left-4 right-4 bg-white/90 dark:bg-gray-900/90 backdrop-blur-sm p-4 rounded-lg shadow-lg z-20">
+              <div className="flex items-center gap-2">
+                <span className="inline-block w-3 h-3 bg-green-500 rounded-full animate-pulse"></span>
+                <p className="font-mono text-sm">
+                  Currently working on: Flutter + Node.js projects
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      {/* About me & Technical Experience section */}
+      <section className="py-12 md:py-16 px-4 md:px-0 mx-2 md:mx-4">
+        <div className="flex flex-col md:flex-row gap-12 items-start">
+          <div className="w-full md:w-1/2 lg:w-2/5">
+            <div className="relative group">
+              <div className="absolute -inset-1 bg-gradient-to-r from-primary-100 to-purple-600 rounded-lg blur opacity-25 group-hover:opacity-75 transition duration-500"></div>
+              <div className="relative bg-white dark:bg-gray-800 p-6 rounded-lg shadow-xl">
+                <h3 className="text-2xl font-bold mb-3">About Me</h3>
+                <p className="text-gray-600 dark:text-gray-400 mb-4">
+                  I'm a passionate and self-driven developer who graduated from
+                  Lagos State University. My journey into software development
+                  began with curiosity — experimenting with HTML, CSS, and
+                  JavaScript — and has grown into a deep commitment to building
+                  user-focused, functional applications.
+                </p>
+                <p className="text-gray-600 dark:text-gray-400 mb-4">
+                  I've been actively learning Software development through
+                  real-world projects, exploring technologies like React,
+                  Flutter, Firebase, Supabase, Nodejs, Zustand, Riverpod,
+                  Provider, socket.io, MongoDB, and Tailwind CSS. Whether it's
+                  building a Chat Application or crafting responsive interfaces,
+                  I love turning ideas into working solutions that matter.
+                </p>
+                <p className="text-gray-600 dark:text-gray-400">
+                  Outside of coding, I enjoy learning about software
+                  architecture, collaborating with other developers, and finding
+                  creative ways to solve everyday problems with code. My goal is
+                  simple: keep growing, keep building, and deliver software that
+                  makes an impact.
+                </p>
+                <div className="mt-4 flex gap-3">
+                  <a
+                    href="https://github.com/HarlabE"
+                    target="_blank"
+                    className="w-10 h-10 flex items-center justify-center rounded-full bg-gray-100 dark:bg-gray-700 hover:bg-secondary-200 dark:hover:bg-primary-900 transition-colors duration-300"
+                  >
+                    <i className="fa-brands fa-github text-xl"></i>
+                  </a>
+                  <a
+                    href="https://www.linkedin.com/in/ganiyu-olagunju-537312245/"
+                    target="_blank"
+                    className="w-10 h-10 flex items-center justify-center rounded-full bg-gray-100 dark:bg-gray-700 hover:bg-secondary-200 dark:hover:bg-primary-900 transition-colors duration-300"
+                  >
+                    <i className="fa-brands fa-linkedin text-xl"></i>
+                  </a>
+                  <a
+                    href="https://x.com/G_u_n_j_u"
+                    target="_blank"
+                    className="w-10 h-10 flex items-center justify-center rounded-full bg-gray-100 dark:bg-gray-700 hover:bg-secondary-200 dark:hover:bg-primary-900 transition-colors duration-300"
+                  >
+                    <i className="fa-brands fa-twitter text-xl"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="w-full md:w-1/2 lg:w-3/5">
+            <h3 className="text-2xl font-bold mb-6">Technical Expertise</h3>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <div className="p-5 rounded-2xl bg-white dark:bg-gray-800 shadow-md hover:shadow-lg transition-shadow duration-300 border-l-4 border-primary-500">
+                <h4 className="text-lg font-semibold mb-2 flex items-center">
+                  <span className="material-symbols-outlined mr-2">code</span>
+                  Frontend Development
+                </h4>
+                <p className="text-gray-600 dark:text-gray-400">
+                  Crafting responsive UIs with React, Next.js, and modern CSS
+                  frameworks like Tailwind CSS.
+                </p>
+              </div>
+              <div className="p-5 rounded-2xl bg-white dark:bg-gray-800 shadow-md hover:shadow-lg transition-shadow duration-300 border-l-4 border-red-500">
+                <h4 className="text-lg font-semibold mb-2 flex items-center">
+                  <span className="material-symbols-outlined mr-2">mobile</span>
+                  Mobile Development
+                </h4>
+                <p className="text-gray-600 dark:text-gray-400">
+                  Architecting scalable mobile solutions with Flutter, focusing
+                  on Clean Architecture, reactive state management, and seamless
+                  integration with NoSQL environments.
+                </p>
+              </div>
+              <div className="p-5 rounded-2xl bg-white dark:bg-gray-800 shadow-md hover:shadow-lg transition-shadow duration-300 border-l-4 border-purple-500">
+                <h4 className="text-lg font-semibold mb-2 flex items-center">
+                  <span className="material-symbols-outlined mr-2">
+                    storage
+                  </span>
+                  Backend Development
+                </h4>
+                <p className="text-gray-600 dark:text-gray-400">
+                  Building robust APIs and server-side applications with
+                  Node.js, Express, and MongoDB.
+                </p>
+              </div>
+              <div className="p-5 rounded-2xl bg-white dark:bg-gray-800 shadow-md hover:shadow-lg transition-shadow duration-300 border-l-4 border-blue-500">
+                <h4 className="text-lg font-semibold mb-2 flex items-center">
+                  <span className="material-symbols-outlined mr-2">
+                    devices
+                  </span>
+                  Responsive Design
+                </h4>
+                <p className="text-gray-600 dark:text-gray-400">
+                  Creating seamless experiences across devices with mobile-first
+                  approach and adaptive layouts.
+                </p>
+              </div>
+              <div className="p-5 rounded-2xl bg-white dark:bg-gray-800 shadow-md hover:shadow-lg transition-shadow duration-300 border-l-4 border-green-500">
+                <h4 className="text-lg font-semibold mb-2 flex items-center">
+                  <span className="material-symbols-outlined mr-2">speed</span>
+                  Performance Optimization
+                </h4>
+                <p className="text-gray-600 dark:text-gray-400">
+                  Enhancing load times and user experience through code
+                  splitting, lazy loading, and caching strategies.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Projects section */}
+      <section className="py-16 mx-2 md:mx-4">
+        <h2 className="text-3xl font-bold mb-8 text-center">
+          Featured Projects
+        </h2>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+          <Project
+            hoverTitle="Diaspora"
+            hoverDescription="A Social media mobile app"
+            stacks={both}
+            title="Diospora"
+            description="A Social media app created by an organization called Brightfort which i worked for"
+            //   githubLink="https://github.com/HarlabE/RiverWallet.git"
+            image="diaspora.jpg"
+          />
+          <Project
+            hoverTitle="TrustId"
+            hoverDescription="Anti-fraud Id checker"
+            stacks={mobile}
+            title="TrustId"
+            description="A Crypto Currency Wallet with live charts that display current prices, "
+            githubLink="https://github.com/HarlabE/RiverWallet.git"
+            image="https://images.unsplash.com/photo-1603899122634-f086ca5f5ddd?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8c2VjdXJlfGVufDB8fDB8fHww"
+          />
+          <Project
+            hoverTitle="Jambay"
+            hoverDescription="Ticket Booking web app "
+            stacks={project1}
+            title="Jambay"
+            description="Ticket booking platform along side concession purchase "
+            githubLink="https://github.com/HarlabE/jambay_backend.git"
+            image="https://plus.unsplash.com/premium_photo-1718674394245-9f270c5fd2b3?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8dGlja2V0fGVufDB8fDB8fHww"
+          />
+        </div>
+        <div className="text-center mt-12">
+          <Link
+            to="/projects"
+            className="inline-flex items-center gap-2 px-5 py-3 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-full hover:border-primary-50 dark:hover:border-primary-100 transition-all duration-300 shadow-md hover:shadow-lg"
+          >
+            View All Projects
+            <span className="material-symbols-outlined">arrow_forward</span>
+          </Link>
+        </div>
+      </section>
+
+      {/* Skills section */}
+      <section className="py-16 bg-gray-50 dark:bg-gray-800">
+        <h2 className="text-3xl font-bold mb-12 text-center">
+          Skills & Technologies
+        </h2>
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mx-2 md:mx-4">
+          <div className="bg-white dark:bg-gray-700 p-5 rounded-lg shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 hover:border-primary-500 border border-transparent">
+            <div className="flex items-center gap-3 mb-3">
+              <i className="fa-brands fa-react text-2xl text-blue-500"></i>
+              <h3 className="text-lg font-semibold">Mobile Development</h3>
+            </div>
+            <ul className="space-y-2 text-gray-600 dark:text-gray-300">
+              <li className="flex items-center gap-2">
+                <span className="material-symbols-outlined text-primary-100 text-xs">
+                  check_circle
+                </span>
+                Flutter
+              </li>
+              <li className="flex items-center gap-2">
+                <span className="material-symbols-outlined text-primary-100 text-xs">
+                  check_circle
+                </span>
+                Dart
+              </li>
+              <li className="flex items-center gap-2">
+                <span className="material-symbols-outlined text-primary-100 text-sm">
+                  check_circle
+                </span>
+                Code magic & shore bird
+              </li>
+              <li className="flex items-center gap-2">
+                <span className="material-symbols-outlined text-primary-100 text-sm">
+                  check_circle
+                </span>
+                Riverpod
+              </li>
+              <li className="flex items-center gap-2">
+                <span className="material-symbols-outlined text-primary-100 text-sm">
+                  check_circle
+                </span>
+                Provider
+              </li>
+            </ul>
+          </div>
+          <div className="bg-white dark:bg-gray-700 p-5 rounded-lg shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 hover:border-primary-500 border border-transparent">
+            <div className="flex items-center gap-3 mb-3">
+              <i className="fa-brands fa-react text-2xl text-blue-500"></i>
+              <h3 className="text-lg font-semibold">Frontend</h3>
+            </div>
+            <ul className="space-y-2 text-gray-600 dark:text-gray-300">
+              <li className="flex items-center gap-2">
+                <span className="material-symbols-outlined text-primary-100 text-xs">
+                  check_circle
+                </span>
+                React & Next.js
+              </li>
+              <li className="flex items-center gap-2">
+                <span className="material-symbols-outlined text-primary-100 text-xs">
+                  check_circle
+                </span>
+                Zustand
+              </li>
+              <li className="flex items-center gap-2">
+                <span className="material-symbols-outlined text-primary-100 text-sm">
+                  check_circle
+                </span>
+                Tailwind CSS
+              </li>
+              <li className="flex items-center gap-2">
+                <span className="material-symbols-outlined text-primary-100 text-sm">
+                  check_circle
+                </span>
+                Bootstrap
+              </li>
+              <li className="flex items-center gap-2">
+                <span className="material-symbols-outlined text-primary-100 text-sm">
+                  check_circle
+                </span>
+                JavaScript
+              </li>
+            </ul>
+          </div>
+          <div className="bg-white dark:bg-gray-700 p-5 rounded-lg shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 hover:border-primary-500 border border-transparent">
+            <div className="flex items-center gap-3 mb-3">
+              <i className="fa-brands fa-node-js text-2xl text-green-600"></i>
+              <h3 className="text-lg font-semibold">Backend</h3>
+            </div>
+            <ul className="space-y-2 text-gray-600 dark:text-gray-300">
+              <li className="flex items-center gap-2">
+                <span className="material-symbols-outlined text-primary-100 text-sm">
+                  check_circle
+                </span>
+                Node.js & Express
+              </li>
+              <li className="flex items-center gap-2">
+                <span className="material-symbols-outlined text-primary-100 text-sm">
+                  check_circle
+                </span>
+                REST API
+              </li>
+              <li className="flex items-center gap-2">
+                <span className="material-symbols-outlined text-primary-100 text-sm">
+                  check_circle
+                </span>
+                FireBase
+              </li>
+              <li className="flex items-center gap-2">
+                <span className="material-symbols-outlined text-primary-100 text-sm">
+                  check_circle
+                </span>
+                SupaBase
+              </li>
+            </ul>
+          </div>
+          <div className="bg-white dark:bg-gray-700 p-5 rounded-lg shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 hover:border-primary-500 border border-transparent">
+            <div className="flex items-center gap-3 mb-3">
+              <span className="material-symbols-outlined text-2xl text-blue-700">
+                storage
+              </span>
+              <h3 className="text-lg font-semibold">Databases</h3>
+            </div>
+            <ul className="space-y-2 text-gray-600 dark:text-gray-300">
+              <li className="flex items-center gap-2">
+                <span className="material-symbols-outlined text-primary-100 text-sm">
+                  check_circle
+                </span>
+                MongoDB
+              </li>
+              <li className="flex items-center gap-2">
+                <span className="material-symbols-outlined text-primary-100 text-sm">
+                  check_circle
+                </span>
+                Mongoose
+              </li>
+              <li className="flex items-center gap-2">
+                <span className="material-symbols-outlined text-primary-100 text-sm">
+                  check_circle
+                </span>
+                Sqlite & Sqflite
+              </li>
+              <li className="flex items-center gap-2">
+                <span className="material-symbols-outlined text-primary-100 text-sm">
+                  check_circle
+                </span>
+                Sequelize
+              </li>
+              <li className="flex items-center gap-2">
+                <span className="material-symbols-outlined text-primary-100 text-sm">
+                  check_circle
+                </span>
+                Postgres
+              </li>
+            </ul>
+          </div>
+          <div className="bg-white dark:bg-gray-700 p-5 rounded-lg shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 hover:border-primary-500 border border-transparent">
+            <div className="flex items-center gap-3 mb-3">
+              <span className="material-symbols-outlined text-2xl text-red-600">
+                psychology
+              </span>
+              <h3 className="text-lg font-semibold">Testing</h3>
+            </div>
+            <ul className="space-y-2 text-gray-600 dark:text-gray-300">
+              <li className="flex items-center gap-2">
+                <span className="material-symbols-outlined text-primary-100 text-sm">
+                  check_circle
+                </span>
+                Jest & React Testing Library
+              </li>
+              <li className="flex items-center gap-2">
+                <span className="material-symbols-outlined text-primary-100 text-sm">
+                  check_circle
+                </span>
+                Cypress
+              </li>
+              <li className="flex items-center gap-2">
+                <span className="material-symbols-outlined text-primary-100 text-sm">
+                  check_circle
+                </span>
+                TDD Methodology
+              </li>
+              <li className="flex items-center gap-2">
+                <span className="material-symbols-outlined text-primary-100 text-sm">
+                  check_circle
+                </span>
+                Performance Testing
+              </li>
+            </ul>
+          </div>
+          <div className="bg-white dark:bg-gray-700 p-5 rounded-lg shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 hover:border-primary-500 border border-transparent">
+            <div className="flex items-center gap-3 mb-3">
+              <span className="material-symbols-outlined text-2xl text-yellow-600">
+                handyman
+              </span>
+              <h3 className="text-lg font-semibold">Tools</h3>
+            </div>
+            <ul className="space-y-2 text-gray-600 dark:text-gray-300">
+              <li className="flex items-center gap-2">
+                <span className="material-symbols-outlined text-primary-100 text-sm">
+                  check_circle
+                </span>
+                Git & GitHub
+              </li>
+              <li className="flex items-center gap-2">
+                <span className="material-symbols-outlined text-primary-100 text-sm">
+                  check_circle
+                </span>
+                VS Code
+              </li>
+              <li className="flex items-center gap-2">
+                <span className="material-symbols-outlined text-primary-100 text-sm">
+                  check_circle
+                </span>
+                Vite
+              </li>
+              <li className="flex items-center gap-2">
+                <span className="material-symbols-outlined text-primary-100 text-sm">
+                  check_circle
+                </span>
+                NPM
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+};
+
+export default HomePage;
