@@ -75,7 +75,7 @@ const ContactPage = () => {
                 </a>
                 <a
                   href="https://x.com/G_U_N_J_U"
-                  target="blank"
+                  target="_blank"
                   className="w-10 h-10 flex items-center justify-center rounded-full bg-gray-100 dark:bg-gray-800 hover:bg-primary-100 dark:hover:bg-primary-900/70 transition-all duration-300 transform hover:scale-110"
                 >
                   <i className="fa-brands fa-twitter text-xl"></i>

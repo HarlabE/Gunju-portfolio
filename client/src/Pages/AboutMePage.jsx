@@ -14,7 +14,7 @@ const AboutMePage = () => {
               <div className="absolute -inset-1 bg-gradient-to-r from-primary-600 to-purple-600 rounded-lg blur opacity-25 group-hover:opacity-75 transition duration-500"></div>
               <div className="relative h-[400px] rounded-lg overflow-hidden shadow-xl transform hover:scale-[1.02] transition-transform duration-500">
                 <img
-                  src="./gunju.jpg"
+                  src="./face.png"
                   loading="lazy"
                   alt="Profile of Ganiyu Olagunju"
                   keywords="developer, coding, professional, portrait"
@@ -45,21 +45,21 @@ const AboutMePage = () => {
               <div className="mt-6 flex justify-center gap-4">
                 <a
                   href="https://github.com/HarlabE"
-                  target="blank"
+                  target="_blank"
                   className="w-10 h-10 flex items-center justify-center rounded-full bg-gray-100 dark:bg-gray-600 hover:bg-secondary-200 dark:hover:bg-primary-900 transition-all duration-300 hover:scale-110"
                 >
                   <i className="fa-brands fa-github text-xl"></i>
                 </a>
                 <a
                   href="https://www.linkedin.com/in/ganiyu-olagunju-537312245"
-                  target="blank"
+                  target="_blank"
                   className="w-10 h-10 flex items-center justify-center rounded-full bg-gray-100 dark:bg-gray-600 hover:bg-secondary-200 dark:hover:bg-primary-900 transition-all duration-300 hover:scale-110"
                 >
                   <i className="fa-brands fa-linkedin text-xl"></i>
                 </a>
                 <a
                   href="https://x.com/G_U_N_J_U"
-                  target="blank"
+                  target="_blank"
                   className="w-10 h-10 flex items-center justify-center rounded-full bg-gray-100 dark:bg-gray-600 hover:bg-primary-100 dark:hover:bg-primary-900 transition-all duration-300 hover:scale-110"
                 >
                   <i className="fa-brands fa-twitter text-xl"></i>
@@ -75,24 +75,25 @@ const AboutMePage = () => {
               My Journey
             </h3>
             <p className="text-gray-600 dark:text-gray-300 mb-4 leading-relaxed">
-              I'm a passionate and self-driven developer currently studying at
-              the University of Ibadan. My journey into web development began
-              with curiosity — experimenting with HTML, CSS, and JavaScript —
-              and has grown into a deep commitment to building user-focused,
-              functional applications.
+              I'm a self-driven developer and graduate of Lagos State
+              University, passionate about building functional, user-focused
+              applications. What started as curiosity with HTML, CSS, and
+              JavaScript has grown into a commitment to creating solutions that
+              are both practical and impactful.
             </p>
             <p className="text-gray-600 dark:text-gray-300 mb-4 leading-relaxed">
-              I’ve been actively learning full stack development through
-              real-world projects, exploring technologies like React, Nodejs,
-              Zustand, socket.io, MongoDB, and Tailwind CSS. Whether it's
-              building a Chat Application or crafting responsive interfaces, I
-              love turning ideas into working solutions that matter.
+              I've been actively developing my skills through real-world
+              projects, working with technologies like React, Flutter, Node.js,
+              Firebase, Supabase, and MongoDB. From building chat applications
+              to crafting responsive interfaces, I focus on turning ideas into
+              practical, user-focused solutions.
             </p>
             <p className="text-gray-600 dark:text-gray-300 leading-relaxed">
-              Outside of coding, I enjoy learning about software architecture,
+              Outside of coding, I enjoy exploring software architecture,
               collaborating with other developers, and finding creative ways to
-              solve everyday problems with code. My goal is simple: keep
-              growing, keep building, and deliver software that makes an impact.
+              solve everyday problems with code. My goal is simple: to keep
+              growing, keep building, and create software that makes a
+              meaningful impact.
             </p>
           </div>
 

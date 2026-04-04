@@ -8,27 +8,27 @@ const Footer = () => {
         <div className="md:col-span-1">
           <h3 className="text-xl font-bold mb-4">Olagunju Ganiyu</h3>
           <p className="text-gray-600 dark:text-gray-400 mb-4">
-            Full-Stack Developer building impactful digital experiences and
+            Software Developer building impactful digital experiences and
             delivering practical solutions to real-world problems.
           </p>
           <div className="flex gap-4">
             <a
               href="https://github.com/HarlabE"
-              target="blank"
+              target="_blank"
               className="w-10 h-10 flex items-center justify-center rounded-full bg-gray-100 dark:bg-gray-700 hover:bg-primary-50 dark:hover:bg-primary-900 transition-colors duration-300"
             >
               <i className="fa-brands fa-github text-xl"></i>
             </a>
             <a
               href="https://www.linkedin.com/in/ganiyu-olagunju-537312245/"
-              target="blank"
+              target="_blank"
               className="w-10 h-10 flex items-center justify-center rounded-full bg-gray-100 dark:bg-gray-700 hover:bg-primary-50 dark:hover:bg-primary-900 transition-colors duration-300"
             >
               <i className="fa-brands fa-linkedin text-xl"></i>
             </a>
             <a
               href="https://x.com/G_U_N_J_U"
-              target="blank"
+              target="_blank"
               className="w-10 h-10 flex items-center justify-center rounded-full bg-gray-100 dark:bg-gray-700 hover:bg-primary-50 dark:hover:bg-primary-900 transition-colors duration-300"
             >
               <i className="fa-brands fa-twitter text-xl"></i>

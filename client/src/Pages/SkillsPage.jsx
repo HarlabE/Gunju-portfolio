@@ -117,6 +117,64 @@ const SkillsPage = () => {
         <div className="bg-white dark:bg-gray-700 rounded-xl shadow-lg p-6 hover:shadow-xl transition-all duration-300 transform hover:scale-[1.02]">
           <div className="mb-4 flex items-center gap-3">
             <span className="w-12 h-12 bg-primary-100 dark:bg-primary-900/40 text-secondary-200 dark:text-primary-400 rounded-full flex items-center justify-center">
+              <span className="material-symbols-outlined text-3xl">mobile</span>
+            </span>
+            <h3 className="text-xl font-bold">Mobile Development</h3>
+          </div>
+          <div className="space-y-4">
+            <div>
+              <div className="flex justify-between mb-1">
+                <span className="text-sm font-medium">Dart</span>
+                <span className="text-sm font-medium">80%</span>
+              </div>
+              <div className="h-2 bg-gray-200 dark:bg-gray-600 rounded-full overflow-hidden">
+                <div
+                  className="h-full bg-primary-100 rounded-full"
+                  style={{ width: "80%" }}
+                ></div>
+              </div>
+            </div>
+            <div>
+              <div className="flex justify-between mb-1">
+                <span className="text-sm font-medium">Flutter</span>
+                <span className="text-sm font-medium">80%</span>
+              </div>
+              <div className="h-2 bg-gray-200 dark:bg-gray-600 rounded-full overflow-hidden">
+                <div
+                  className="h-full bg-primary-100 rounded-full"
+                  style={{ width: "80%" }}
+                ></div>
+              </div>
+            </div>
+            <div>
+              <div className="flex justify-between mb-1">
+                <span className="text-sm font-medium">Riverpod</span>
+                <span className="text-sm font-medium">60%</span>
+              </div>
+              <div className="h-2 bg-gray-200 dark:bg-gray-600 rounded-full overflow-hidden">
+                <div
+                  className="h-full bg-primary-100 rounded-full"
+                  style={{ width: "60%" }}
+                ></div>
+              </div>
+            </div>
+            <div>
+              <div className="flex justify-between mb-1">
+                <span className="text-sm font-medium">Bloc</span>
+                <span className="text-sm font-medium">40%</span>
+              </div>
+              <div className="h-2 bg-gray-200 dark:bg-gray-600 rounded-full overflow-hidden">
+                <div
+                  className="h-full bg-primary-100 rounded-full"
+                  style={{ width: "40%" }}
+                ></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="bg-white dark:bg-gray-700 rounded-xl shadow-lg p-6 hover:shadow-xl transition-all duration-300 transform hover:scale-[1.02]">
+          <div className="mb-4 flex items-center gap-3">
+            <span className="w-12 h-12 bg-primary-100 dark:bg-primary-900/40 text-secondary-200 dark:text-primary-400 rounded-full flex items-center justify-center">
               <span className="material-symbols-outlined text-3xl">cloud</span>
             </span>
             <h3 className="text-xl font-bold">DevOps & Cloud</h3>
@@ -149,6 +207,79 @@ const SkillsPage = () => {
             <div>
               <div className="flex justify-between mb-1">
                 <span className="text-sm font-medium">GitHub actions</span>
+                <span className="text-sm font-medium">60%</span>
+              </div>
+              <div className="h-2 bg-gray-200 dark:bg-gray-600 rounded-full overflow-hidden">
+                <div
+                  className="h-full bg-primary-100 rounded-full"
+                  style={{ width: "60%" }}
+                ></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div className="bg-white dark:bg-gray-700 rounded-xl shadow-lg p-6 hover:shadow-xl transition-all duration-300 transform hover:scale-[1.02]">
+          <div className="mb-4 flex items-center gap-3">
+            <span className="w-12 h-12 bg-primary-100 dark:bg-primary-900/40 text-secondary-200 dark:text-primary-400 rounded-full flex items-center justify-center">
+              <span className="material-symbols-outlined text-3xl">
+                Storage
+              </span>
+            </span>
+            <h3 className="text-xl font-bold">Database</h3>
+          </div>
+          <div className="space-y-4">
+            <div>
+              <div className="flex justify-between mb-1">
+                <span className="text-sm font-medium">MongoDb</span>
+                <span className="text-sm font-medium">80%</span>
+              </div>
+              <div className="h-2 bg-gray-200 dark:bg-gray-600 rounded-full overflow-hidden">
+                <div
+                  className="h-full bg-primary-100 rounded-full"
+                  style={{ width: "80%" }}
+                ></div>
+              </div>
+            </div>
+            <div>
+              <div className="flex justify-between mb-1">
+                <span className="text-sm font-medium">PostgreSQL</span>
+                <span className="text-sm font-medium">60%</span>
+              </div>
+              <div className="h-2 bg-gray-200 dark:bg-gray-600 rounded-full overflow-hidden">
+                <div
+                  className="h-full bg-primary-100 rounded-full"
+                  style={{ width: "60%" }}
+                ></div>
+              </div>
+            </div>
+            <div>
+              <div className="flex justify-between mb-1">
+                <span className="text-sm font-medium">MySQL</span>
+                <span className="text-sm font-medium">50%</span>
+              </div>
+              <div className="h-2 bg-gray-200 dark:bg-gray-600 rounded-full overflow-hidden">
+                <div
+                  className="h-full bg-primary-100 rounded-full"
+                  style={{ width: "50%" }}
+                ></div>
+              </div>
+            </div>
+            <div>
+              <div className="flex justify-between mb-1">
+                <span className="text-sm font-medium">Redis</span>
+                <span className="text-sm font-medium">50%</span>
+              </div>
+              <div className="h-2 bg-gray-200 dark:bg-gray-600 rounded-full overflow-hidden">
+                <div
+                  className="h-full bg-primary-100 rounded-full"
+                  style={{ width: "50%" }}
+                ></div>
+              </div>
+            </div>
+            <div>
+              <div className="flex justify-between mb-1">
+                <span className="text-sm font-medium">SQLite(SQflite)</span>
                 <span className="text-sm font-medium">60%</span>
               </div>
               <div className="h-2 bg-gray-200 dark:bg-gray-600 rounded-full overflow-hidden">
