@@ -67,26 +67,25 @@ const HomePage = () => {
               <div className="relative bg-white dark:bg-gray-800 p-6 rounded-lg shadow-xl">
                 <h3 className="text-2xl font-bold mb-3">About Me</h3>
                 <p className="text-gray-600 dark:text-gray-400 mb-4">
-                  I'm a passionate and self-driven developer who graduated from
-                  Lagos State University. My journey into software development
-                  began with curiosity — experimenting with HTML, CSS, and
-                  JavaScript — and has grown into a deep commitment to building
-                  user-focused, functional applications.
+                  I'm a self-driven developer and graduate of Lagos State
+                  University, passionate about building functional, user-focused
+                  applications. What started as curiosity with HTML, CSS, and
+                  JavaScript has grown into a commitment to creating solutions
+                  that are both practical and impactful.
                 </p>
                 <p className="text-gray-600 dark:text-gray-400 mb-4">
-                  I've been actively learning Software development through
-                  real-world projects, exploring technologies like React,
-                  Flutter, Firebase, Supabase, Nodejs, Zustand, Riverpod,
-                  Provider, socket.io, MongoDB, and Tailwind CSS. Whether it's
-                  building a Chat Application or crafting responsive interfaces,
-                  I love turning ideas into working solutions that matter.
+                  I’ve been actively developing my skills through real-world
+                  projects, working with technologies like React, Flutter,
+                  Node.js, Firebase, Supabase, and MongoDB. From building chat
+                  applications to crafting responsive interfaces, I focus on
+                  turning ideas into practical, user-focused solutions.
                 </p>
                 <p className="text-gray-600 dark:text-gray-400">
-                  Outside of coding, I enjoy learning about software
-                  architecture, collaborating with other developers, and finding
-                  creative ways to solve everyday problems with code. My goal is
-                  simple: keep growing, keep building, and deliver software that
-                  makes an impact.
+                  Outside of coding, I enjoy exploring software architecture,
+                  collaborating with other developers, and finding creative ways
+                  to solve everyday problems with code. My goal is simple: to
+                  keep growing, keep building, and create software that makes a
+                  meaningful impact.
                 </p>
                 <div className="mt-4 flex gap-3">
                   <a
