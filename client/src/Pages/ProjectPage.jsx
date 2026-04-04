@@ -53,7 +53,7 @@ const ProjectPage = () => {
           hoverDescription="Anti-fraud Id checker"
           stacks={mobile}
           title="TrustId"
-          description="A Crypto Currency Wallet with live charts that display current prices, "
+          description="An App to validate the authenticity of a person or business"
           githubLink="https://github.com/HarlabE/RiverWallet.git"
           image="https://images.unsplash.com/photo-1603899122634-f086ca5f5ddd?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8c2VjdXJlfGVufDB8fDB8fHww"
         />
